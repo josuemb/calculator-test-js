@@ -7,7 +7,7 @@
   "version": "0.0.1",
   "dependencies": {
     "mocha": "^11.8.0",
-    "webdriverio": "^9.31.2"
+    "webdriverio": "^10.2.0"
   },
   "devDependencies": {
     "@wdio/cli": "^9.31.2",
